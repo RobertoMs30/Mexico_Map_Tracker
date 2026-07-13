@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased text-foreground;
+    background: linear-gradient(135deg, #C5ADC5 0%, #B2B5E0 100%); /* Gradiente violeta pastel a azul acero claro */
+    min-height: 100vh;
+  }
+  
+  /* Override background colors for better contrast */
+  .bg-background {
+    background: linear-gradient(135deg, #C5ADC5 0%, #B2B5E0 100%) !important;
+  }
+  
+  .bg-white {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(10px);
+  }
+  
+  /* Ensure sidebar has good contrast */
+  aside {
+    background-color: rgba(255, 255, 255, 0.98) !important;
+    backdrop-filter: blur(15px);
+  }
+  
+  /* Style for section headers with icons */
+  .sidebar-section-header {
+    background-color: rgba(255, 255, 255, 0.7) !important;
+    border: 1px solid rgba(197, 173, 197, 0.3);
+    backdrop-filter: blur(8px);
+  }
+  
+  /* Hover states for better interaction */
+  .sidebar-section-header:hover {
+    background-color: rgba(255, 255, 255, 0.85) !important;
+    border-color: rgba(197, 173, 197, 0.5);
+  }
+  
+  /* Card styles for IP items */
+  .sidebar-ip-card {
+    background-color: rgba(255, 255, 255, 0.8) !important;
+    border-color: rgba(197, 173, 197, 0.4) !important;
+  }
+  
+  .sidebar-ip-card:hover {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+  }
+}
