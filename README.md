@@ -111,10 +111,6 @@ Cada ciudad tiene configuraciones específicas:
 4. Push a la rama (`git push origin feature/AmazingFeature`)
 5. Abrir Pull Request
 
-## 📄 Licencia
-
-MIT License - ver archivo `LICENSE` para detalles.
-
 ---
 
 **Desarrollado para el monitoreo de infraestructura de transmisión televisiva en México** 📺🇲🇽
