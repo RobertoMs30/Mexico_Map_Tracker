@@ -67,11 +67,6 @@ buildCommand: npm install && npm run build
 startCommand: npm start
 ```
 
-### Variables de Entorno
-```bash
-NODE_ENV=production
-PORT=10000
-```
 
 ## 📍 Ciudades y Equipos
 
